@@ -1,0 +1,26 @@
+# Node.js
+node_modules/
+dist/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Ambiente
+.env
+.env.*
+
+# Logs
+*.log
+
+# Uploads
+uploads/
+
+# VS Code
+.vscode/
+
+# Sistema
+.DS_Store
+Thumbs.db

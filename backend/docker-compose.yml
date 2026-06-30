@@ -1,0 +1,21 @@
+services:
+  postgres:
+    image: postgres:17
+
+    container_name: truckwise_postgres
+
+    restart: always
+
+    environment:
+      POSTGRES_USER: truckwise
+      POSTGRES_PASSWORD: truckwise
+      POSTGRES_DB: truckwise
+
+    ports:
+      - "5432:5432"
+
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
